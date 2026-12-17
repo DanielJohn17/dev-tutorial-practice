@@ -2,3 +2,13 @@ node_modules
 .ipynb_*
 
 .env
+
+# C++ / CMake / clangd / IDE artifacts
+build/
+.cache/
+*.out
+*.o
+core
+core.*
+.vscode/
+.idea/
